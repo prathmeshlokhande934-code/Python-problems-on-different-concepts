@@ -22,10 +22,7 @@ product3.add_iteam_prise(300)
 
 discount=Mart()
 print(discount.add_discount(100))
-
-
-
-
+#also can be soved usnig only function
     
 
 
